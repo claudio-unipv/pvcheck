@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "pvcheck"
-version = "0.1.6"
+version = "0.2.0"
 description = "Perform automatic tests of the output produced by command line programs"
 authors = [
     "Claudio Cusano <claudio.cusano@unipv.it>"
